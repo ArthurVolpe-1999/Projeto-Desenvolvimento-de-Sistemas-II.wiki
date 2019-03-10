@@ -269,3 +269,5 @@ https://drive.google.com/open?id=1MnJSII2A-ZkuW6i1AtC727Zlwy-bsvRV
 
 **Diagrama de Classes:**
 https://drive.google.com/open?id=1u5hsaa77TOJT166W3bLmOjI9ePQmFZwQ
+
+No diagrama de classes desenvolvido por nós, foi utilizado o padrão de análise: Party, que consiste em uma abstração de pessoas e unidades organizacionais, com utilidade para modelar entidades.
