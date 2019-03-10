@@ -30,6 +30,7 @@ Fluxo Principal:
 Fluxo Alternativo (3): O Prestador de Serviços verifica a Disponibilidade
 1. a.	O Prestador encontra-se indisponível
 2. b.	O prestador envia um aviso de Indisponibilidade.
+
 Fluxo Alternativo (6): O Cliente consulta o Orçamento do Serviço
 1. a.	O Cliente verifica se o Orçamento foi aprovado
 2. b.	O Cliente recebe um aviso de Rejeição
@@ -73,8 +74,8 @@ Fluxo Principal:
 2. -O Agenciador negocia o Serviço com o Cliente
 3. -O Agenciador procura Fornecedores de Serviço
 4. -O Agenciador seleciona Fornecedores de Serviço
-5. - O Agenciador contrata Fornecedores de Serviço
-6. - O Agenciador planeja o Serviço
+5. -O Agenciador contrata Fornecedores de Serviço
+6. -O Agenciador planeja o Serviço
 8. -O Agenciador monitora a execução dos serviços
 9. -O Agenciador avisa ao cliente sobre o andamento do serviço
 10. -O Agenciador Emite a nota fiscal
