@@ -1,6 +1,6 @@
 
 
-## **Objetivo do Projeto:**
+## **Objetivo do Projeto**
 
 O projeto tem como objetivo mostrar detalhadamente como ocorre a contratação de um Serviço, tais como, Visão da Empresa, Visão da Informação e Visão da Computação.
 
@@ -10,7 +10,7 @@ Alguns Processos de Negócio também serão detalhados, tais como: Contratar Ser
 
 ***
 
-## **Funcionalidades do Sistema:**
+## **Funcionalidades do Sistema**
 
 ****Contratar Serviço (Caso de Uso 1)****
 
@@ -264,16 +264,16 @@ Fluxo Principal:
 
 ***
 
-**Diagrama de Caso de Uso:**
+## **Diagrama de Caso de Uso**
 https://drive.google.com/open?id=1MnJSII2A-ZkuW6i1AtC727Zlwy-bsvRV
 
 ***
 
-**Diagrama de Classes:**
+## **Diagrama de Classes**
 https://drive.google.com/open?id=1u5hsaa77TOJT166W3bLmOjI9ePQmFZwQ
 
 ***
 
-****Padrões de Análise:****
+## ****Padrões de Análise****
 
 Order: Neste passo, o processo descreve o pedido do cliente para o seu agenciador, onde o cliente deseja um serviço feito pelo prestador de serviços.
