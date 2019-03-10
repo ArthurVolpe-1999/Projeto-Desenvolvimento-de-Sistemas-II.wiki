@@ -23,13 +23,13 @@ Ator Primário: Cliente
 Ator Secundário: Prestador de Serviço.
 Pré-Condições: O cliente precisa ter selecionado o Serviço.
 Fluxo Principal:
-1-	O cliente seleciona o serviço
-2-	O cliente solicita um Orçamento
-3-	O Prestador de Serviços verifica a disponibilidade do serviço
-4-	O Prestador de Serviços informa o orçamento do serviço
-5-	O cliente verifica o orçamento do serviço 
-6-	O Prestador cria um contrato
-7-	O Cliente assina o contrato
+1. 	O cliente seleciona o serviço
+2. 	O cliente solicita um Orçamento
+3. 	O Prestador de Serviços verifica a disponibilidade do serviço
+4. 	O Prestador de Serviços informa o orçamento do serviço
+5. 	O cliente verifica o orçamento do serviço 
+6. 	O Prestador cria um contrato
+7. 	O Cliente assina o contrato
 Fluxo Alternativo (3): O Prestador de Serviços verifica a Disponibilidade
 a.	O Prestador encontra-se indisponível
 b.	O prestador envia um aviso de Indisponibilidade.
