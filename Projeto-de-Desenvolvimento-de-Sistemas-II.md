@@ -1,6 +1,6 @@
 
 
-**Objetivo do Projeto:**
+## **Objetivo do Projeto:**
 
 O projeto tem como objetivo mostrar detalhadamente como ocorre a contratação de um Serviço, tais como, Visão da Empresa, Visão da Informação e Visão da Computação.
 
@@ -10,9 +10,9 @@ Alguns Processos de Negócio também serão detalhados, tais como: Contratar Ser
 
 ***
 
-**Funcionalidades do Sistema:**
+## **Funcionalidades do Sistema:**
 
-Contratar Serviço (Caso de Uso 1)
+****Contratar Serviço (Caso de Uso 1)****
 
 Objetivo: O Cliente tem como objetivo contratar um serviço
 
