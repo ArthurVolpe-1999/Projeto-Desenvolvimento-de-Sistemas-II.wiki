@@ -8,8 +8,7 @@ Durante esse projeto, veremos minuciosamente qual é a Participação do Cliente
 
 Alguns Processos de Negócio também serão detalhados, tais como: Contratar Serviço - Planejar Serviço - Pagar Serviço - Monitorar e Controlar
 
-
-
+***
 
 **Funcionalidades do Sistema:**
 
@@ -263,12 +262,17 @@ Pré-Condições: Um serviço contratado
 Fluxo Principal:
 1. O Gestor de Sistema restringi ou libera os acessos dos usuários
 
+***
 
 **Diagrama de Caso de Uso:**
 https://drive.google.com/open?id=1MnJSII2A-ZkuW6i1AtC727Zlwy-bsvRV
 
+***
+
 **Diagrama de Classes:**
 https://drive.google.com/open?id=1u5hsaa77TOJT166W3bLmOjI9ePQmFZwQ
+
+***
 
 ****Padrões de Análise:****
 
