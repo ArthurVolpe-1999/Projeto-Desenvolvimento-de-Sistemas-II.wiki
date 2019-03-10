@@ -41,6 +41,7 @@ Fluxo Alternativo (6): O Cliente consulta o Orçamento do Serviço
 2. b.	O Cliente recebe um aviso de Rejeição
 
 
+
 Pagar Serviço (Caso de Uso 2)
 
 Objetivo: O Cliente tem como objetivo pagar o serviço
@@ -59,6 +60,7 @@ Fluxo Principal:
 3. -O cliente mostra o comprovante de pagamento para o Prestador de Serviços
 
 
+
 Avaliar Serviço (Caso de Uso 3)
 
 Objetivo: O Cliente tem como objetivo avaliar o serviço
@@ -75,6 +77,7 @@ Fluxo Principal:
 1. -O Cliente recebe um Questionário de Avaliação do Serviço
 2. -O cliente responde o Questionário de Avaliação do Serviço
 3. -O Prestador de Serviço recebe um questionário de avaliação do Gestor de Serviço
+
 
 
 Negociar Serviço (Caso de Uso 4)
@@ -103,6 +106,7 @@ Fluxo Principal:
 12. -O Agenciador paga os Fornecedores de Serviço
 
 
+
 Emite Nota Fiscal (Caso de Uso 5)
 
 Objetivo: O Fornecedor emite a nota fiscal
@@ -123,6 +127,7 @@ Fluxo Principal:
 5. - O Sistema paga o Prestador de Serviços e gera um comprovante de pagamento.  
 
 
+
 Executa Serviço (Caso de Uso 6)
 
 Objetivo: O Prestador de Serviços executa o serviço
@@ -141,6 +146,7 @@ Fluxo Principal:
 3. -O Prestador de Serviços planeja o serviço
 4. - O serviço é executado pelo Prestador de Serviços
 5. - O Prestador de Serviços emite uma nota fiscal
+
 
 
 
@@ -166,6 +172,7 @@ Fluxo Principal:
 7. - O Cliente passa a monitorar a execução do Serviço
 
 
+
 Oferece Serviço (Caso de Uso 8)
 
 Objetivo: O Agenciador tem como objetivo oferecer o Serviço para o Prestador de Serviços
@@ -181,6 +188,7 @@ Pré-Condições: É necessário ter pelo menos um Agenciador
 Fluxo Principal:
 1. -O Agenciador vende um serviço para um cliente
 2. - O Agenciador oferece o serviço para um Prestador de Serviços
+
 
 
 Monitorar Execução do Serviço (Caso de Uso 9)
@@ -203,6 +211,7 @@ Fluxo Principal:
 5. - Uma mensagem sobre o estado do serviço é enviada para o Cliente
 
 
+
 Monitorar o consumo de recursos de Infraestrutura (Caso de Uso 10)
 
 Objetivo: O Gestor de Sistema monitora o consumo de recursos de Infraestrutura
@@ -219,6 +228,7 @@ Fluxo Principal:
 1. -O Gestor de Sistema monitora o consumo de recursos de infraestrutura
 
 
+
 Faturar o uso do Sistema para cada usuário (Caso de Uso 11)
 
 Objetivo: O Gestor de Sistema fatura o uso do sistema para cada usuário 
@@ -233,6 +243,7 @@ Pré-Condições: Um serviço contratado
 
 Fluxo Principal:
 1. -O Gestor de Sistema fatura o uso do sistema para cada usuário
+
 
 
 Liberar ou restringir acesso ao usuário (Caso de Uso 12)
