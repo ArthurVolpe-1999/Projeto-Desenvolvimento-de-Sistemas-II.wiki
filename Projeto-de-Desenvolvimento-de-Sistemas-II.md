@@ -1,6 +1,7 @@
 
 
-**Objetivo do Projeto:
+Objetivo do Projeto:
+
 O projeto tem como objetivo mostrar detalhadamente como ocorre a contratação de um Serviço, tais como, Visão da Empresa, Visão da Informação e Visão da Computação.
 Durante esse projeto, veremos minuciosamente qual é a Participação do Cliente (Procurar o Serviço, Contratar o Serviço, Paga o Serviço e etc.), do Agenciador (Oferecer o Serviço, Procura Fornecedores, Planeja o Serviço e etc.), do Prestador de Serviços (Oferece Serviços Específicos, Executa o Serviço Específico, Emite a Nota Fiscal e etc.), do Gestor do Sistema (Gerencia o acesso ao  Sistema, Monitora o consumo de recursos de Infraestrutura e etc.).
 Alguns Processos de Negócio também serão detalhados, tais como:
@@ -8,10 +9,11 @@ Alguns Processos de Negócio também serão detalhados, tais como:
 •	Planejar Serviço
 •	Pagar Serviço
 •	Monitorar e Controlar
-**
 
 
-**Funcionalidades do Sistema:
+
+Funcionalidades do Sistema:
+
 Contratar Serviço (Caso de Uso 1)
 
 Objetivo: O Cliente tem como objetivo contratar um serviço
@@ -198,7 +200,7 @@ Ator Primário: Gestor de Sistema
 Ator Secundário: Cliente
 Pré-Condições: Um serviço contratado
 Fluxo Principal:
-1-O Gestor de Sistema restringi ou libera os acessos dos usuários**
+1-O Gestor de Sistema restringi ou libera os acessos dos usuários
 
 
 **Diagrama de Caso de Uso:**
