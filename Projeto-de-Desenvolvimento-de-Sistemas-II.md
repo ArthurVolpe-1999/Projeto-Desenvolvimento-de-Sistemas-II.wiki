@@ -80,10 +80,15 @@ Fluxo Principal:
 Negociar Serviço (Caso de Uso 4)
 
 Objetivo: O Cliente tem como objetivo negociar o serviço diretamente com o Agenciador.
+
 Requisitos: Ter contratado um cliente e um agenciador
+
 Ator Primário: Cliente
+
 Ator Secundário: Agenciador
+
 Pré-Condições: O Cliente precisa ter selecionado um serviço para negociá-lo com o gerenciador.
+
 Fluxo Principal:
 1. -O Agenciador Oferece o Serviço
 2. -O Agenciador negocia o Serviço com o Cliente
@@ -101,10 +106,15 @@ Fluxo Principal:
 Emite Nota Fiscal (Caso de Uso 5)
 
 Objetivo: O Fornecedor emite a nota fiscal
+
 Requisitos: O cliente precisa ter contratado um serviço
+
 Ator Primário: Fornecedor
+
 Ator Secundário: Cliente
+
 Pré-Condições: O Cliente precisa ter contratado um serviço para o Fornecedor emitir uma nota fiscal
+
 Fluxo Principal:
 1. -O Fornecedor recebe uma nota fiscal do serviço
 2. -O Fornecedor emite uma nota fiscal do serviço
@@ -116,10 +126,15 @@ Fluxo Principal:
 Executa Serviço (Caso de Uso 6)
 
 Objetivo: O Prestador de Serviços executa o serviço
+
 Requisitos: O agenciador precisa ter contratado um prestador de serviço
+
 Ator Primário: Prestador de Serviço
+
 Ator Secundário: Agenciador
+
 Pré-Condições: É necessário ter pelo menos um Prestador de Serviço
+
 Fluxo Principal:
 1. -O Prestador de serviços oferece um serviço específico.
 2. - O Agenciador contrata o Prestador
@@ -132,10 +147,15 @@ Fluxo Principal:
 Planeja Serviço (Caso de Uso 7)
 
 Objetivo: O Prestador de Serviços tem como objetivo planejar o serviço
+
 Requisitos: Ter um serviço contratado
+
 Ator Primário: Prestador de Serviço
+
 Ator Secundário: Cliente
+
 Pré-Condições: É necessário ter pelo menos um Prestador de Serviço
+
 Fluxo Principal:
 1. -O Prestador de serviços lista as atividades do serviço
 2. - O Prestador de serviços sequencia as atividades de serviço
@@ -149,10 +169,15 @@ Fluxo Principal:
 Oferece Serviço (Caso de Uso 8)
 
 Objetivo: O Agenciador tem como objetivo oferecer o Serviço para o Prestador de Serviços
+
 Requisitos: Ter um serviço contratado
+
 Ator Primário: Agenciador
+
 Ator Secundário: Prestador de Serviços
+
 Pré-Condições: É necessário ter pelo menos um Agenciador
+
 Fluxo Principal:
 1. -O Agenciador vende um serviço para um cliente
 2. - O Agenciador oferece o serviço para um Prestador de Serviços
@@ -161,10 +186,15 @@ Fluxo Principal:
 Monitorar Execução do Serviço (Caso de Uso 9)
 
 Objetivo: O Cliente tem como objetivo monitorar a execução do serviço contratado.
+
 Requisitos: Ter um serviço contratado
+
 Ator Primário: Cliente
+
 Ator Secundário: Prestador de Serviços
+
 Pré-Condições: Um serviço contratado
+
 Fluxo Principal:
 1. -O Cliente atualiza o estado do serviço
 2. - O Prestador de Serviços recebe uma mensagem e avalia o resultado das atividades
@@ -176,10 +206,15 @@ Fluxo Principal:
 Monitorar o consumo de recursos de Infraestrutura (Caso de Uso 10)
 
 Objetivo: O Gestor de Sistema monitora o consumo de recursos de Infraestrutura
+
 Requisitos: Ter um serviço contratado
+
 Ator Primário: Gestor de Sistema
+
 Ator Secundário: Prestador de Serviços
+
 Pré-Condições: Um serviço contratado
+
 Fluxo Principal:
 1. -O Gestor de Sistema monitora o consumo de recursos de infraestrutura
 
@@ -187,10 +222,15 @@ Fluxo Principal:
 Faturar o uso do Sistema para cada usuário (Caso de Uso 11)
 
 Objetivo: O Gestor de Sistema fatura o uso do sistema para cada usuário 
+
 Requisitos: Ter um serviço contratado
+
 Ator Primário: Gestor de Sistema
+
 Ator Secundário: Cliente
+
 Pré-Condições: Um serviço contratado
+
 Fluxo Principal:
 1. -O Gestor de Sistema fatura o uso do sistema para cada usuário
 
@@ -198,10 +238,15 @@ Fluxo Principal:
 Liberar ou restringir acesso ao usuário (Caso de Uso 12)
 
 Objetivo: O Gestor de Sistema controla os acessos ao sistema
+
 Requisitos: Ter um serviço contratado
+
 Ator Primário: Gestor de Sistema
+
 Ator Secundário: Cliente
+
 Pré-Condições: Um serviço contratado
+
 Fluxo Principal:
 1. -O Gestor de Sistema restringi ou libera os acessos dos usuários
 
