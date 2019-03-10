@@ -43,7 +43,7 @@ Fluxo Alternativo (6): O Cliente consulta o Orçamento do Serviço
 
 
 
-Pagar Serviço (Caso de Uso 2)
+****Pagar Serviço (Caso de Uso 2)****
 
 Objetivo: O Cliente tem como objetivo pagar o serviço
 
@@ -62,7 +62,7 @@ Fluxo Principal:
 
 
 
-Avaliar Serviço (Caso de Uso 3)
+****Avaliar Serviço (Caso de Uso 3)****
 
 Objetivo: O Cliente tem como objetivo avaliar o serviço
 
@@ -81,7 +81,7 @@ Fluxo Principal:
 
 
 
-Negociar Serviço (Caso de Uso 4)
+****Negociar Serviço (Caso de Uso 4)****
 
 Objetivo: O Cliente tem como objetivo negociar o serviço diretamente com o Agenciador.
 
@@ -108,7 +108,7 @@ Fluxo Principal:
 
 
 
-Emite Nota Fiscal (Caso de Uso 5)
+****Emite Nota Fiscal (Caso de Uso 5)****
 
 Objetivo: O Fornecedor emite a nota fiscal
 
@@ -129,7 +129,7 @@ Fluxo Principal:
 
 
 
-Executa Serviço (Caso de Uso 6)
+****Executa Serviço (Caso de Uso 6)****
 
 Objetivo: O Prestador de Serviços executa o serviço
 
@@ -151,7 +151,7 @@ Fluxo Principal:
 
 
 
-Planeja Serviço (Caso de Uso 7)
+****Planeja Serviço (Caso de Uso 7)****
 
 Objetivo: O Prestador de Serviços tem como objetivo planejar o serviço
 
@@ -174,7 +174,7 @@ Fluxo Principal:
 
 
 
-Oferece Serviço (Caso de Uso 8)
+****Oferece Serviço (Caso de Uso 8)****
 
 Objetivo: O Agenciador tem como objetivo oferecer o Serviço para o Prestador de Serviços
 
@@ -192,7 +192,7 @@ Fluxo Principal:
 
 
 
-Monitorar Execução do Serviço (Caso de Uso 9)
+****Monitorar Execução do Serviço (Caso de Uso 9)****
 
 Objetivo: O Cliente tem como objetivo monitorar a execução do serviço contratado.
 
@@ -213,7 +213,7 @@ Fluxo Principal:
 
 
 
-Monitorar o consumo de recursos de Infraestrutura (Caso de Uso 10)
+****Monitorar o consumo de recursos de Infraestrutura (Caso de Uso 10)****
 
 Objetivo: O Gestor de Sistema monitora o consumo de recursos de Infraestrutura
 
@@ -230,7 +230,7 @@ Fluxo Principal:
 
 
 
-Faturar o uso do Sistema para cada usuário (Caso de Uso 11)
+****Faturar o uso do Sistema para cada usuário (Caso de Uso 11)****
 
 Objetivo: O Gestor de Sistema fatura o uso do sistema para cada usuário 
 
@@ -247,7 +247,7 @@ Fluxo Principal:
 
 
 
-Liberar ou restringir acesso ao usuário (Caso de Uso 12)
+****Liberar ou restringir acesso ao usuário (Caso de Uso 12)****
 
 Objetivo: O Gestor de Sistema controla os acessos ao sistema
 
