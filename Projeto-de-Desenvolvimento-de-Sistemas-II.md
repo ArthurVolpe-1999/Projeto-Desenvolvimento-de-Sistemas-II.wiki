@@ -14,10 +14,15 @@ Funcionalidades do Sistema:
 Contratar Serviço (Caso de Uso 1)
 
 Objetivo: O Cliente tem como objetivo contratar um serviço
+
 Requisitos: Ter pelo menos um Cliente e um Serviço.
+
 Ator Primário: Cliente
+
 Ator Secundário: Prestador de Serviço.
+
 Pré-Condições: O cliente precisa ter selecionado o Serviço.
+
 Fluxo Principal:
 1. 	O cliente seleciona o serviço
 2. 	O cliente solicita um Orçamento
@@ -39,10 +44,15 @@ Fluxo Alternativo (6): O Cliente consulta o Orçamento do Serviço
 Pagar Serviço (Caso de Uso 2)
 
 Objetivo: O Cliente tem como objetivo pagar o serviço
+
 Requisitos: Ter pelo menos um Cliente e um Serviço.
+
 Ator Primário: Cliente
+
 Ator Secundário: Prestador de Serviço
+
 Pré-Condições: O Prestador de Serviço precisa ter emitido a nota fiscal para o Cliente pagar a mesma.
+
 Fluxo Principal:
 1. -O Prestador de Serviços emite a nota fiscal
 2. -O cliente paga o Serviço
@@ -52,10 +62,15 @@ Fluxo Principal:
 Avaliar Serviço (Caso de Uso 3)
 
 Objetivo: O Cliente tem como objetivo avaliar o serviço
+
 Requisitos: Ter contratado um serviço
+
 Ator Primário: Cliente
+
 Ator Secundário: Prestador de Serviço
-Pré-Condições: O Cliente precisa ter contratado um serviço para avalia-lo.
+
+Pré-Condições: O Cliente precisa ter contratado um serviço para avaliá-lo.
+
 Fluxo Principal:
 1. -O Cliente recebe um Questionário de Avaliação do Serviço
 2. -O cliente responde o Questionário de Avaliação do Serviço
