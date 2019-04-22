@@ -4,55 +4,63 @@
 
 ****1) Afiliação de Cliente:****
 
-Identificador : UC001
+Identificador: UC001
 
-Nome : Solicita Afiliação
+Nome: Solicita Afiliação
 
-Atores : Cliente (Principal) 
+Ator Principal: Cliente
 
-Sumário : Permitir o cliente solicitar a afiliação ao Agenciador
+Sumário: Permitir o cliente solicitar a afiliação ao Agenciador
 
-Complexidade : Alta
+Complexidade: Alta
 
-Pré-Condições : Formulário de afiliação do cliente exibido
+Pré-Condições: Formulário de afiliação do cliente exibido
 
 Fluxo Principal:
 
-Pós-Condição : Informações de afiliação do cliente enviada e solicitação aprovada
+Pós-Condição: Informações de afiliação do cliente enviada e solicitação aprovada
 
-Pontos de Inclusão : Não há
+Pontos de Inclusão: Não há
 
-Pontos de Extensão : Não há
+Pontos de Extensão: Não há
 
 ***
 
 ****2) Afiliação de Prestador de Serviço:****
 
-Identificador 👍  UC002
+Identificador:  UC002
 
-Nome : Prestador Solicita Afiliação
+Nome: Prestador Solicita Afiliação
 
-Atores : Prestador de Serviço (Principal)
+Ator Principal: Prestador de Serviço 
 
-Sumário : Permitir o Prestador de Serviço solicitar afiliação ao Agenciador
+Sumário: Permitir o Prestador de Serviço solicitar afiliação ao Agenciador
 
-Complexidade : Alta
+Complexidade: Alta
 
-Pré-Condições : Formulário de afiliação do Prestador de Serviço deve ser exibido
+Pré-Condições: Formulário de afiliação do Prestador de Serviço deve ser exibido
 
 Fluxo Principal: 
 
-Pós-Condição : Informações do Prestador de Serviço deve ser armazenada e sua solicitação deve ser aprovada
+Pós-Condição: Informações do Prestador de Serviço deve ser armazenada e sua solicitação deve ser aprovada
 
-Pontos de Inclusão : Não há
+Pontos de Inclusão: Não há
 
-Pontos de Extensão : Não há
+Pontos de Extensão: Não há
 
 ***
 
 ****3) Elaboração de Proposta de Orçamento para Cliente:****
 
+Identificador: UC003
 
+Nome: Proposta de orçamento para cliente
+
+Ator Principal: Agenciador
+
+Ator Secundário: Cliente
+
+Sumário: Permitir o Agenciador criar uma proposta de orçamento e enviá-la ao cliente
 
 ***
 ## Diagrama de Classes
