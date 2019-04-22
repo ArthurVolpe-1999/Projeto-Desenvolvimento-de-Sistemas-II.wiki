@@ -46,7 +46,7 @@ Pontos de Extensão : Não há
 
 ***
 
-****3) Elaboração de Proposta de Orçamento para Cliente:****
+## 3) Elaboração de Proposta de Orçamento para Cliente:
 
 ***
 ## Diagrama de Classes
