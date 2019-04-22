@@ -22,16 +22,29 @@ Pontos de Inclusão : Não há
 
 Pontos de Extensão : Não há
 
+***
+
 ****2) Afiliação de Prestador de Serviço:****
+
 Identificador -> UC002
-Nome -> Prestador Solicita Afiliação
-Atores -> Prestador de Serviço (Principal)
-Sumário -> Permitir o Prestador de Serviço solicitar afiliação ao Agenciador
-Complexidade -> Alta
-Pré-Condições -> Formulário de afiliação do Prestador de Serviço deve ser exibido
-Pós-Condição -> Informações do Prestador de Serviço deve ser armazenada e sua solicitação deve ser aprovada
-Pontos de Inclusão -> Não há
-Pontos de Extensão -> Não há
+
+Nome : Prestador Solicita Afiliação
+
+Atores : Prestador de Serviço (Principal)
+
+Sumário : Permitir o Prestador de Serviço solicitar afiliação ao Agenciador
+
+Complexidade : Alta
+
+Pré-Condições : Formulário de afiliação do Prestador de Serviço deve ser exibido
+
+Pós-Condição : Informações do Prestador de Serviço deve ser armazenada e sua solicitação deve ser aprovada
+
+Pontos de Inclusão : Não há
+
+Pontos de Extensão : Não há
+
+***
 
 ****3) Elaboração de Proposta de Orçamento para Cliente:****
 
