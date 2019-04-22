@@ -76,9 +76,9 @@ Pontos de Extensão: Não há
 
 ***
 ## Diagrama de Classes
-https://drive.google.com/open?id=1r7n17QSrsA75EzgY1QNU9V_ZNzzZpLQr
+https://drive.google.com/open?id=1AO4-4wiCo3B9MbfZavbv04mQSA-LykHh
 ***
 
 
 ## Diagrama de Caso de Uso
-https://drive.google.com/open?id=1AO4-4wiCo3B9MbfZavbv04mQSA-LykHh
+https://drive.google.com/open?id=1r7n17QSrsA75EzgY1QNU9V_ZNzzZpLQr
