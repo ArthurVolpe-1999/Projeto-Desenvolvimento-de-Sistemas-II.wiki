@@ -10,9 +10,10 @@
 
 ***
 ## Diagrama de Classes
-
+https://drive.google.com/drive/folders/1r7n17QSrsA75EzgY1QNU9V_ZNzzZpLQr
 
 ***
 
 
 ## Diagrama de Caso de Uso
+https://drive.google.com/drive/folders/1AO4-4wiCo3B9MbfZavbv04mQSA-LykHh
