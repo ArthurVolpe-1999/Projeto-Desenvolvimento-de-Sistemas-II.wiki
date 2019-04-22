@@ -14,7 +14,7 @@ Sumário: Permitir o cliente solicitar a afiliação ao Agenciador
 
 Complexidade: Alta
 
-Pré-Condições: Formulário de afiliação do cliente exibido
+Pré-Condição: Formulário de afiliação do cliente exibido
 
 Fluxo Principal:
 
@@ -38,7 +38,7 @@ Sumário: Permitir o Prestador de Serviço solicitar afiliação ao Agenciador
 
 Complexidade: Alta
 
-Pré-Condições: Formulário de afiliação do Prestador de Serviço deve ser exibido
+Pré-Condição: Formulário de afiliação do Prestador de Serviço deve ser exibido
 
 Fluxo Principal: 
 
@@ -61,6 +61,18 @@ Ator Principal: Agenciador
 Ator Secundário: Cliente
 
 Sumário: Permitir o Agenciador criar uma proposta de orçamento e enviá-la ao cliente
+
+Complexidade: Alta
+
+Pré-Condição: O Agenciador e Cliente deverão negociar o serviço para que uma proposta de orçamento seja enviada
+
+Fluxo Principal:
+
+Pós-Condição: A proposta de orçamento deverá chegar até o cliente e ele deverá aprová-la
+
+Pontos de Inclusão: Não há
+
+Pontos de Extensão: Não há
 
 ***
 ## Diagrama de Classes
