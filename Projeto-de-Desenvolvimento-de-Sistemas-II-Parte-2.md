@@ -16,6 +16,12 @@ Complexidade: Alta
 
 Pré-Condição: Formulário de afiliação do cliente exibido
 
+Pós-Condição: Informações de afiliação do cliente enviada e solicitação aprovada
+
+Pontos de Inclusão: Não há
+
+Pontos de Extensão: Não há
+
 Fluxo Principal:
 
 1- Cliente solicita filiação
@@ -23,13 +29,6 @@ Fluxo Principal:
 2- Agenciador avalia filiação
 
 3- Agenciador aprova filiação
-
-Pós-Condição: Informações de afiliação do cliente enviada e solicitação aprovada
-
-Pontos de Inclusão: Não há
-
-Pontos de Extensão: Não há
-
 ***
 
 ****2) Afiliação de Prestador de Serviço: Feito por Guilherme Calce****
@@ -46,19 +45,19 @@ Complexidade: Alta
 
 Pré-Condição: Formulário de afiliação do Prestador de Serviço deve ser exibido
 
-Fluxo Principal: 
-
-1- Cliente solicita filiação
-
-2- Agenciador avalia filiação
-
-3- Agenciador aprova filiação
-
 Pós-Condição: Informações do Prestador de Serviço deve ser armazenada e sua solicitação deve ser aprovada
 
 Pontos de Inclusão: Não há
 
 Pontos de Extensão: Não há
+
+Fluxo Principal: 
+
+1- Prestador de Serviço solicita filiação
+
+2- Agenciador avalia filiação
+
+3- Agenciador aprova filiação
 
 ***
 
