@@ -2,16 +2,25 @@
 
 ***
 
-1) Afiliação de Cliente:
-Identificador -> UC001
-Nome -> Solicita Afiliação
-Atores -> Cliente (Principal)
-Sumário -> Permitir o cliente solicitar a afiliação ao Agenciador
-Complexidade -> Alta
-Pré-Condições -> Formulário de afiliação do cliente exibido
-Pós-Condição -> Informações de afiliação do cliente enviada e solicitação aprovada
-Pontos de Inclusão -> Não há
-Pontos de Extensão -> Não há
+****1) Afiliação de Cliente:
+
+Identificador : UC001
+
+Nome : Solicita Afiliação
+
+Atores : Cliente (Principal) 
+
+Sumário : Permitir o cliente solicitar a afiliação ao Agenciador
+
+Complexidade : Alta
+
+Pré-Condições : Formulário de afiliação do cliente exibido
+
+Pós-Condição : Informações de afiliação do cliente enviada e solicitação aprovada
+
+Pontos de Inclusão : Não há
+
+Pontos de Extensão : Não há
 
 ****2) Afiliação de Prestador de Serviço:****
 Identificador -> UC002
