@@ -16,6 +16,8 @@ Complexidade: Alta
 
 Pré-Condição: Formulário de afiliação do cliente exibido
 
+Fluxo Principal:
+
 1- Cliente solicita filiação
 
 2- Agenciador avalia filiação
