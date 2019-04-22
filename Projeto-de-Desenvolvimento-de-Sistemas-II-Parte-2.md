@@ -24,19 +24,6 @@ Pontos de Extensão: Não há
 
 Fluxo Principal:
 
-1- O cliente especifica o Serviço
-
-2- O cliente Solicita um Orçamento do Serviço
-
-3- O Prestador de Serviço verifica a Disponibilidade
-
-4- Se disponível, ele elabora o Orçamento de Serviço
-
-5- O Prestador de Serviço publica o Orçamento de Serviço
-
-6- Se aprovado pelo Cliente o Prestador de Serviço elabora um contrato
-
-7- E por fim, o Cliente assina o contrato
 
 
 ***
@@ -88,6 +75,23 @@ Pós-Condição: A proposta de orçamento deverá chegar até o cliente e ele de
 Pontos de Inclusão: Não há
 
 Pontos de Extensão: Não há
+
+
+1- O cliente especifica o Serviço
+
+2- O cliente Solicita um Orçamento do Serviço
+
+3- O Prestador de Serviço verifica a Disponibilidade
+
+4- Se disponível, ele elabora o Orçamento de Serviço
+
+5- O Prestador de Serviço publica o Orçamento de Serviço
+
+6- Se aprovado pelo Cliente o Prestador de Serviço elabora um contrato
+
+7- E por fim, o Cliente assina o contrato
+
+
 
 ***
 ## Diagrama de Classes
