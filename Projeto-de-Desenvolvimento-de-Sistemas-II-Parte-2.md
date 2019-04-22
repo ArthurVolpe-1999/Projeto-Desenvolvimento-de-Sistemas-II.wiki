@@ -16,15 +16,15 @@ Complexidade: Alta
 
 Pré-Condição: Formulário de afiliação do cliente exibido
 
+1- Cliente solicita filiação
+2- Agenciador avalia filiação
+3- Agenciador aprova filiação
+
 Pós-Condição: Informações de afiliação do cliente enviada e solicitação aprovada
 
 Pontos de Inclusão: Não há
 
 Pontos de Extensão: Não há
-
-Fluxo Principal:
-
-
 
 ***
 
@@ -43,6 +43,10 @@ Complexidade: Alta
 Pré-Condição: Formulário de afiliação do Prestador de Serviço deve ser exibido
 
 Fluxo Principal: 
+
+1- Cliente solicita filiação
+2- Agenciador avalia filiação
+3- Agenciador aprova filiação
 
 Pós-Condição: Informações do Prestador de Serviço deve ser armazenada e sua solicitação deve ser aprovada
 
@@ -68,29 +72,21 @@ Complexidade: Alta
 
 Pré-Condição: O Agenciador e Cliente deverão negociar o serviço para que uma proposta de orçamento seja enviada
 
+Fluxo Principal:
+
+1- O cliente especifica o Serviço
+2- O cliente Solicita um Orçamento do Serviço
+3- O Prestador de Serviço verifica a Disponibilidade
+4- Se disponível, ele elabora o Orçamento de Serviço
+5- O Prestador de Serviço publica o Orçamento de Serviço
+6- Se aprovado pelo Cliente o Prestador de Serviço elabora um contrato
+7- E por fim, o Cliente assina o contrato
+
 Pós-Condição: A proposta de orçamento deverá chegar até o cliente e ele deverá aprová-la
 
 Pontos de Inclusão: Não há
 
 Pontos de Extensão: Não há
-
-Fluxo Principal:
-
-1- O cliente especifica o Serviço
-
-2- O cliente Solicita um Orçamento do Serviço
-
-3- O Prestador de Serviço verifica a Disponibilidade
-
-4- Se disponível, ele elabora o Orçamento de Serviço
-
-5- O Prestador de Serviço publica o Orçamento de Serviço
-
-6- Se aprovado pelo Cliente o Prestador de Serviço elabora um contrato
-
-7- E por fim, o Cliente assina o contrato
-
-
 
 ***
 ## Diagrama de Classes
