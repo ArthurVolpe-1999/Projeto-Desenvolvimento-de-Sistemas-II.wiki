@@ -77,6 +77,12 @@ Complexidade: Alta
 
 Pré-Condição: O Agenciador e Cliente deverão negociar o serviço para que uma proposta de orçamento seja enviada
 
+Pós-Condição: A proposta de orçamento deverá chegar até o cliente e ele deverá aprová-la
+
+Pontos de Inclusão: Não há
+
+Pontos de Extensão: Não há
+
 Fluxo Principal:
 
 1- O cliente especifica o Serviço
@@ -92,12 +98,6 @@ Fluxo Principal:
 6- Se aprovado pelo Cliente o Prestador de Serviço elabora um contrato
 
 7- E por fim, o Cliente assina o contrato
-
-Pós-Condição: A proposta de orçamento deverá chegar até o cliente e ele deverá aprová-la
-
-Pontos de Inclusão: Não há
-
-Pontos de Extensão: Não há
 
 ***
 ## Diagrama de Classes
