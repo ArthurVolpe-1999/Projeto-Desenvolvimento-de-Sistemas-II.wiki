@@ -2,7 +2,7 @@
 
 ***
 
-****1) Afiliação de Cliente:
+****1) Afiliação de Cliente:****
 
 ****2) Afiliação de Prestador de Serviço:
 
