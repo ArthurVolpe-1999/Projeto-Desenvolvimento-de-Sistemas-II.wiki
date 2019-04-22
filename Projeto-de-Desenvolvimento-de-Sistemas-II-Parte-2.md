@@ -2,7 +2,7 @@
 
 ***
 
-****1) Afiliação de Cliente:
+****1) Afiliação de Cliente:****
 
 Identificador : UC001
 
