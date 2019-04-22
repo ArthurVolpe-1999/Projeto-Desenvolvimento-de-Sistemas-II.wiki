@@ -2,7 +2,7 @@
 
 ***
 
-****1) Afiliação de Cliente:****
+****1) Afiliação de Cliente: Feito por Guilherme Calce****
 
 Identificador: UC001
 
@@ -26,7 +26,7 @@ Pontos de Extensão: Não há
 
 ***
 
-****2) Afiliação de Prestador de Serviço:****
+****2) Afiliação de Prestador de Serviço: Feito por Guilherme Calce****
 
 Identificador:  UC002
 
@@ -50,7 +50,7 @@ Pontos de Extensão: Não há
 
 ***
 
-****3) Elaboração de Proposta de Orçamento para Cliente:****
+****3) Elaboração de Proposta de Orçamento para Cliente: Feito por Arthur Volpe****
 
 Identificador: UC003
 
