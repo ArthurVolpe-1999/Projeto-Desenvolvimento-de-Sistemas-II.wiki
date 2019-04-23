@@ -9,5 +9,6 @@ O projeto de Desenvolvimento de Sistemas II, é um projeto realizado por Arthur 
 ***
 ## Integrantes do Grupo
 
-Arthur Volpe - 31813399
-Guilherme Calce - 
+- Arthur Volpe - 31813399
+
+- Guilherme Calce - 31887864
