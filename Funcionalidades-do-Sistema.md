@@ -4,82 +4,82 @@
 
 ****Requisitos:**** Ter pelo menos um Cliente e um Serviço.
 
-Ator Primário: Cliente
+****Ator Primário:**** Cliente
 
-Ator Secundário: Prestador de Serviço.
+****Ator Secundário:**** Prestador de Serviço.
 
-Pré-Condições: O cliente precisa ter selecionado o Serviço.
+****Pré-Condições:**** O cliente precisa ter selecionado o Serviço.
 
-Fluxo Principal:
-1. 	O cliente seleciona o serviço
-2. 	O cliente solicita um Orçamento
-3. 	O Prestador de Serviços verifica a disponibilidade do serviço
-4. 	O Prestador de Serviços informa o orçamento do serviço
-5. 	O cliente verifica o orçamento do serviço 
-6. 	O Prestador cria um contrato
-7. 	O Cliente assina o contrato
+****Fluxo Principal:****
+1. O cliente seleciona o serviço
+2. O cliente solicita um Orçamento
+3. O Prestador de Serviços verifica a disponibilidade do serviço
+4. O Prestador de Serviços informa o orçamento do serviço
+5. O cliente verifica o orçamento do serviço 
+6. O Prestador cria um contrato
+7. O Cliente assina o contrato
 
-Fluxo Alternativo (3): O Prestador de Serviços verifica a Disponibilidade
-1. a.	O Prestador encontra-se indisponível
-2. b.	O prestador envia um aviso de Indisponibilidade.
+****Fluxo Alternativo (3):**** O Prestador de Serviços verifica a Disponibilidade
+1. a. O Prestador encontra-se indisponível
+2. b. O prestador envia um aviso de Indisponibilidade.
 
-Fluxo Alternativo (6): O Cliente consulta o Orçamento do Serviço
-1. a.	O Cliente verifica se o Orçamento foi aprovado
-2. b.	O Cliente recebe um aviso de Rejeição
+****Fluxo Alternativo (6):**** O Cliente consulta o Orçamento do Serviço
+1. a. O Cliente verifica se o Orçamento foi aprovado
+2. b. O Cliente recebe um aviso de Rejeição
 
 ***
 
-****Pagar Serviço (Caso de Uso 2)****
+## Pagar Serviço (Caso de Uso 2)
 
-Objetivo: O Cliente tem como objetivo pagar o serviço
+****Objetivo:**** O Cliente tem como objetivo pagar o serviço
 
-Requisitos: Ter pelo menos um Cliente e um Serviço.
+****Requisitos:**** Ter pelo menos um Cliente e um Serviço.
 
-Ator Primário: Cliente
+****Ator Primário:**** Cliente
 
-Ator Secundário: Prestador de Serviço
+****Ator Secundário:**** Prestador de Serviço
 
-Pré-Condições: O Prestador de Serviço precisa ter emitido a nota fiscal para o Cliente pagar a mesma.
+****Pré-Condições:**** O Prestador de Serviço precisa ter emitido a nota fiscal para o Cliente pagar a mesma.
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Prestador de Serviços emite a nota fiscal
 2. O cliente paga o Serviço
 3. O cliente mostra o comprovante de pagamento para o Prestador de Serviços
 
 ***
 
-****Avaliar Serviço (Caso de Uso 3)****
+## Avaliar Serviço (Caso de Uso 3)
 
-Objetivo: O Cliente tem como objetivo avaliar o serviço
+****Objetivo:**** O Cliente tem como objetivo avaliar o serviço
 
-Requisitos: Ter contratado um serviço
+****Requisitos:**** Ter contratado um serviço
 
-Ator Primário: Cliente
+****Ator Primário:**** Cliente
 
-Ator Secundário: Prestador de Serviço
+****Ator Secundário:**** Prestador de Serviço
 
-Pré-Condições: O Cliente precisa ter contratado um serviço para avaliá-lo.
+****Pré-Condições:**** O Cliente precisa ter contratado um serviço para avaliá-lo.
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Cliente recebe um Questionário de Avaliação do Serviço
 2. O cliente responde o Questionário de Avaliação do Serviço
 3. O Prestador de Serviço recebe um questionário de avaliação do Gestor de Serviço
 
 ***
 
-****Negociar Serviço (Caso de Uso 4)****
+## Negociar Serviço (Caso de Uso 4)
 
-Objetivo: O Cliente tem como objetivo negociar o serviço diretamente com o Agenciador.
+****Objetivo:**** O Cliente tem como objetivo negociar o serviço diretamente com o Agenciador.
 
-Requisitos: Ter contratado um cliente e um agenciador
+****Requisitos:**** Ter contratado um cliente e um agenciador
 
-Ator Primário: Cliente
+****Ator Primário:**** Cliente
 
-Ator Secundário: Agenciador
+****Ator Secundário:**** Agenciador
 
-Pré-Condições: O Cliente precisa ter selecionado um serviço para negociá-lo com o gerenciador.
+****Pré-Condições:**** O Cliente precisa ter selecionado um serviço para negociá-lo com o gerenciador.
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Agenciador Oferece o Serviço
 2. O Agenciador negocia o Serviço com o Cliente
 3. O Agenciador procura Fornecedores de Serviço
@@ -94,19 +94,19 @@ Fluxo Principal:
 
 ***
 
-****Emite Nota Fiscal (Caso de Uso 5)****
+## Emite Nota Fiscal (Caso de Uso 5)
 
-Objetivo: O Fornecedor emite a nota fiscal
+****Objetivo:**** O Fornecedor emite a nota fiscal
 
-Requisitos: O cliente precisa ter contratado um serviço
+****Requisitos:**** O cliente precisa ter contratado um serviço
 
-Ator Primário: Fornecedor
+****Ator Primário:**** Fornecedor
 
-Ator Secundário: Cliente
+****Ator Secundário:**** Cliente
 
-Pré-Condições: O Cliente precisa ter contratado um serviço para o Fornecedor emitir uma nota fiscal
+****Pré-Condições:**** O Cliente precisa ter contratado um serviço para o Fornecedor emitir uma nota fiscal
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Fornecedor recebe uma nota fiscal do serviço
 2. O Fornecedor emite uma nota fiscal do serviço
 3. O Cliente recebe a nota fiscal de serviço
@@ -115,19 +115,19 @@ Fluxo Principal:
 
 ***
 
-****Executa Serviço (Caso de Uso 6)****
+## Executa Serviço (Caso de Uso 6)
 
-Objetivo: O Prestador de Serviços executa o serviço
+****Objetivo:**** O Prestador de Serviços executa o serviço
 
-Requisitos: O agenciador precisa ter contratado um prestador de serviço
+****Requisitos:**** O agenciador precisa ter contratado um prestador de serviço
 
-Ator Primário: Prestador de Serviço
+****Ator Primário:**** Prestador de Serviço
 
-Ator Secundário: Agenciador
+****Ator Secundário:**** Agenciador
 
-Pré-Condições: É necessário ter pelo menos um Prestador de Serviço
+****Pré-Condições:**** É necessário ter pelo menos um Prestador de Serviço
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Prestador de serviços oferece um serviço específico.
 2. O Agenciador contrata o Prestador
 3. O Prestador de Serviços planeja o serviço
@@ -136,19 +136,19 @@ Fluxo Principal:
 
 ***
 
-****Planeja Serviço (Caso de Uso 7)****
+## Planeja Serviço (Caso de Uso 7)
 
-Objetivo: O Prestador de Serviços tem como objetivo planejar o serviço
+****Objetivo:**** O Prestador de Serviços tem como objetivo planejar o serviço
 
-Requisitos: Ter um serviço contratado
+****Requisitos:**** Ter um serviço contratado
 
-Ator Primário: Prestador de Serviço
+****Ator Primário:**** Prestador de Serviço
 
-Ator Secundário: Cliente
+****Ator Secundário:**** Cliente
 
-Pré-Condições: É necessário ter pelo menos um Prestador de Serviço
+****Pré-Condições:**** É necessário ter pelo menos um Prestador de Serviço
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Prestador de serviços lista as atividades do serviço
 2. O Prestador de serviços sequencia as atividades de serviço
 3. O Prestador de Serviços atribui recursos
@@ -159,7 +159,7 @@ Fluxo Principal:
 
 ***
 
-****Oferece Serviço (Caso de Uso 8)****
+## Oferece Serviço (Caso de Uso 8)
 
 Objetivo: O Agenciador tem como objetivo oferecer o Serviço para o Prestador de Serviços
 
