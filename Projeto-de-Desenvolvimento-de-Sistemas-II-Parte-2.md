@@ -101,7 +101,7 @@ Fluxo Principal:
 
 ***
 ## Diagrama de Classes
-https://drive.google.com/open?id=1AO4-4wiCo3B9MbfZavbv04mQSA-LykHh
+![](https://github.com/ArthurVolpe-1999/Projeto-DS2/blob/master/ClassDiagram.jpg)
 ***
 
 
