@@ -20,12 +20,12 @@
 - O Cliente assina o contrato
 
 ****Fluxo Alternativo (3):**** O Prestador de Serviços verifica a Disponibilidade
-1. a. O Prestador encontra-se indisponível
-2. b. O prestador envia um aviso de Indisponibilidade.
+- O Prestador encontra-se indisponível
+- O prestador envia um aviso de Indisponibilidade.
 
 ****Fluxo Alternativo (6):**** O Cliente consulta o Orçamento do Serviço
-1. a. O Cliente verifica se o Orçamento foi aprovado
-2. b. O Cliente recebe um aviso de Rejeição
+- O Cliente verifica se o Orçamento foi aprovado
+- O Cliente recebe um aviso de Rejeição
 
 ***
 
@@ -42,9 +42,9 @@
 ****Pré-Condições:**** O Prestador de Serviço precisa ter emitido a nota fiscal para o Cliente pagar a mesma.
 
 ****Fluxo Principal:****
-1. O Prestador de Serviços emite a nota fiscal
-2. O cliente paga o Serviço
-3. O cliente mostra o comprovante de pagamento para o Prestador de Serviços
+- O Prestador de Serviços emite a nota fiscal
+- O cliente paga o Serviço
+- O cliente mostra o comprovante de pagamento para o Prestador de Serviços
 
 ***
 
@@ -61,9 +61,9 @@
 ****Pré-Condições:**** O Cliente precisa ter contratado um serviço para avaliá-lo.
 
 ****Fluxo Principal:****
-1. O Cliente recebe um Questionário de Avaliação do Serviço
-2. O cliente responde o Questionário de Avaliação do Serviço
-3. O Prestador de Serviço recebe um questionário de avaliação do Gestor de Serviço
+- O Cliente recebe um Questionário de Avaliação do Serviço
+- O cliente responde o Questionário de Avaliação do Serviço
+- O Prestador de Serviço recebe um questionário de avaliação do Gestor de Serviço
 
 ***
 
@@ -80,17 +80,17 @@
 ****Pré-Condições:**** O Cliente precisa ter selecionado um serviço para negociá-lo com o gerenciador.
 
 ****Fluxo Principal:****
-1. O Agenciador Oferece o Serviço
-2. O Agenciador negocia o Serviço com o Cliente
-3. O Agenciador procura Fornecedores de Serviço
-4. O Agenciador seleciona Fornecedores de Serviço
-5. O Agenciador contrata Fornecedores de Serviço
-6. O Agenciador planeja o Serviço
-8. O Agenciador monitora a execução dos serviços
-9. O Agenciador avisa ao cliente sobre o andamento do serviço
-10. O Agenciador Emite a nota fiscal
-11. O Cliente paga o Agenciador
-12. O Agenciador paga os Fornecedores de Serviço
+- O Agenciador Oferece o Serviço
+- O Agenciador negocia o Serviço com o Cliente
+- O Agenciador procura Fornecedores de Serviço
+- O Agenciador seleciona Fornecedores de Serviço
+- O Agenciador contrata Fornecedores de Serviço
+- O Agenciador planeja o Serviço
+- O Agenciador monitora a execução dos serviços
+- O Agenciador avisa ao cliente sobre o andamento do serviço
+- O Agenciador Emite a nota fiscal
+- O Cliente paga o Agenciador
+- O Agenciador paga os Fornecedores de Serviço
 
 ***
 
@@ -107,11 +107,11 @@
 ****Pré-Condições:**** O Cliente precisa ter contratado um serviço para o Fornecedor emitir uma nota fiscal
 
 ****Fluxo Principal:****
-1. O Fornecedor recebe uma nota fiscal do serviço
-2. O Fornecedor emite uma nota fiscal do serviço
-3. O Cliente recebe a nota fiscal de serviço
-4. O Cliente paga o serviço e gera um comprovante de pagamento
-5. O Sistema paga o Prestador de Serviços e gera um comprovante de pagamento.  
+- O Fornecedor recebe uma nota fiscal do serviço
+- O Fornecedor emite uma nota fiscal do serviço
+- O Cliente recebe a nota fiscal de serviço
+- O Cliente paga o serviço e gera um comprovante de pagamento
+- O Sistema paga o Prestador de Serviços e gera um comprovante de pagamento.  
 
 ***
 
@@ -128,11 +128,11 @@
 ****Pré-Condições:**** É necessário ter pelo menos um Prestador de Serviço
 
 ****Fluxo Principal:****
-1. O Prestador de serviços oferece um serviço específico.
-2. O Agenciador contrata o Prestador
-3. O Prestador de Serviços planeja o serviço
-4. O serviço é executado pelo Prestador de Serviços
-5. O Prestador de Serviços emite uma nota fiscal
+- O Prestador de serviços oferece um serviço específico.
+- O Agenciador contrata o Prestador
+- O Prestador de Serviços planeja o serviço
+- O serviço é executado pelo Prestador de Serviços
+- O Prestador de Serviços emite uma nota fiscal
 
 ***
 
@@ -149,13 +149,13 @@
 ****Pré-Condições:**** É necessário ter pelo menos um Prestador de Serviço
 
 ****Fluxo Principal:****
-1. O Prestador de serviços lista as atividades do serviço
-2. O Prestador de serviços sequencia as atividades de serviço
-3. O Prestador de Serviços atribui recursos
-4. O Prestador de Serviços elabora um cronograma de pagamento
-5. O Prestador de Serviços publica o planejamento
-6. O Cliente recebe uma mensagem com o planejamento
-7. O Cliente passa a monitorar a execução do Serviço
+- O Prestador de serviços lista as atividades do serviço
+- O Prestador de serviços sequencia as atividades de serviço
+- O Prestador de Serviços atribui recursos
+- O Prestador de Serviços elabora um cronograma de pagamento
+- O Prestador de Serviços publica o planejamento
+- O Cliente recebe uma mensagem com o planejamento
+- O Cliente passa a monitorar a execução do Serviço
 
 ***
 
@@ -172,8 +172,8 @@
 ****Pré-Condições:**** É necessário ter pelo menos um Agenciador
 
 ****Fluxo Principal:****
-1. O Agenciador vende um serviço para um cliente
-2. O Agenciador oferece o serviço para um Prestador de Serviços
+- O Agenciador vende um serviço para um cliente
+- O Agenciador oferece o serviço para um Prestador de Serviços
 
 ***
 
@@ -190,8 +190,8 @@
 ****Pré-Condições:**** Um serviço contratado
 
 ****Fluxo Principal:****
-1. O Cliente atualiza o estado do serviço
-2. O Prestador de Serviços recebe uma mensagem e avalia o resultado das atividades
-3. Se necessário são definidas ações corretivas
-4. O resultado da ação corretiva é avaliado
-5. Uma mensagem sobre o estado do serviço é enviada para o Cliente
+- O Cliente atualiza o estado do serviço
+- O Prestador de Serviços recebe uma mensagem e avalia o resultado das atividades
+- Se necessário são definidas ações corretivas
+- O resultado da ação corretiva é avaliado
+- Uma mensagem sobre o estado do serviço é enviada para o Cliente
