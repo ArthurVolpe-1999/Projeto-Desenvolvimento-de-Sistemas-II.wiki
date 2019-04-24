@@ -1,4 +1,4 @@
-## 1) Afiliação de Cliente: Feito por Guilherme Calce
+## Afiliação de Cliente: Feito por Guilherme Calce
 
 ****Identificador:**** UC001
 
