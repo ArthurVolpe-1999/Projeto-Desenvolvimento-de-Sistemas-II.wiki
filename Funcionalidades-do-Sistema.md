@@ -1,8 +1,8 @@
-****Contratar Serviço (Caso de Uso 1)****
+## Contratar Serviço (Caso de Uso 1)
 
-Objetivo: O Cliente tem como objetivo contratar um serviço
+****Objetivo:**** O Cliente tem como objetivo contratar um serviço
 
-Requisitos: Ter pelo menos um Cliente e um Serviço.
+****Requisitos:**** Ter pelo menos um Cliente e um Serviço.
 
 Ator Primário: Cliente
 
