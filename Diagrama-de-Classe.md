@@ -1,1 +1,1 @@
-![](https://github.com/ArthurVolpe-1999/Projeto-DS2/blob/master/Diagrama%20de%20Classe.mdj)
+![](https://github.com/ArthurVolpe-1999/Projeto-DS2/blob/master/ClassDiagram.jpg)
