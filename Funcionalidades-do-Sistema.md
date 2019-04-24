@@ -11,13 +11,13 @@
 ****Pré-Condições:**** O cliente precisa ter selecionado o Serviço.
 
 ****Fluxo Principal:****
-1. O cliente seleciona o serviço
-2. O cliente solicita um Orçamento
-3. O Prestador de Serviços verifica a disponibilidade do serviço
-4. O Prestador de Serviços informa o orçamento do serviço
-5. O cliente verifica o orçamento do serviço 
-6. O Prestador cria um contrato
-7. O Cliente assina o contrato
+- O cliente seleciona o serviço
+- O cliente solicita um Orçamento
+- O Prestador de Serviços verifica a disponibilidade do serviço
+- O Prestador de Serviços informa o orçamento do serviço
+- O cliente verifica o orçamento do serviço 
+- O Prestador cria um contrato
+- O Cliente assina o contrato
 
 ****Fluxo Alternativo (3):**** O Prestador de Serviços verifica a Disponibilidade
 1. a. O Prestador encontra-se indisponível
