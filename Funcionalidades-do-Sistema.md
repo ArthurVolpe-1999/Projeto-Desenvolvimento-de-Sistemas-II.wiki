@@ -161,88 +161,37 @@
 
 ## Oferece Serviço (Caso de Uso 8)
 
-Objetivo: O Agenciador tem como objetivo oferecer o Serviço para o Prestador de Serviços
+****Objetivo:**** O Agenciador tem como objetivo oferecer o Serviço para o Prestador de Serviços
 
-Requisitos: Ter um serviço contratado
+****Requisitos:**** Ter um serviço contratado
 
-Ator Primário: Agenciador
+****Ator Primário:**** Agenciador
 
-Ator Secundário: Prestador de Serviços
+****Ator Secundário:**** Prestador de Serviços
 
-Pré-Condições: É necessário ter pelo menos um Agenciador
+****Pré-Condições:**** É necessário ter pelo menos um Agenciador
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Agenciador vende um serviço para um cliente
 2. O Agenciador oferece o serviço para um Prestador de Serviços
 
 ***
 
-****Monitorar Execução do Serviço (Caso de Uso 9)****
+## Monitorar Execução do Serviço (Caso de Uso 9)
 
-Objetivo: O Cliente tem como objetivo monitorar a execução do serviço contratado.
+****Objetivo:**** O Cliente tem como objetivo monitorar a execução do serviço contratado.
 
-Requisitos: Ter um serviço contratado
+****Requisitos:**** Ter um serviço contratado
 
-Ator Primário: Cliente
+****Ator Primário:**** Cliente
 
-Ator Secundário: Prestador de Serviços
+****Ator Secundário:**** Prestador de Serviços
 
-Pré-Condições: Um serviço contratado
+****Pré-Condições:**** Um serviço contratado
 
-Fluxo Principal:
+****Fluxo Principal:****
 1. O Cliente atualiza o estado do serviço
 2. O Prestador de Serviços recebe uma mensagem e avalia o resultado das atividades
 3. Se necessário são definidas ações corretivas
 4. O resultado da ação corretiva é avaliado
 5. Uma mensagem sobre o estado do serviço é enviada para o Cliente
-
-***
-
-****Monitorar o consumo de recursos de Infraestrutura (Caso de Uso 10)****
-
-Objetivo: O Gestor de Sistema monitora o consumo de recursos de Infraestrutura
-
-Requisitos: Ter um serviço contratado
-
-Ator Primário: Gestor de Sistema
-
-Ator Secundário: Prestador de Serviços
-
-Pré-Condições: Um serviço contratado
-
-Fluxo Principal:
-1. O Gestor de Sistema monitora o consumo de recursos de infraestrutura
-
-***
-
-****Faturar o uso do Sistema para cada usuário (Caso de Uso 11)****
-
-Objetivo: O Gestor de Sistema fatura o uso do sistema para cada usuário 
-
-Requisitos: Ter um serviço contratado
-
-Ator Primário: Gestor de Sistema
-
-Ator Secundário: Cliente
-
-Pré-Condições: Um serviço contratado
-
-Fluxo Principal:
-1. O Gestor de Sistema fatura o uso do sistema para cada usuário
-
-***
-
-****Liberar ou restringir acesso ao usuário (Caso de Uso 12)****
-
-Objetivo: O Gestor de Sistema controla os acessos ao sistema
-
-Requisitos: Ter um serviço contratado
-
-Ator Primário: Gestor de Sistema
-
-Ator Secundário: Cliente
-
-Pré-Condições: Um serviço contratado
-
-Fluxo Principal:
-1. O Gestor de Sistema restringi ou libera os acessos dos usuários
