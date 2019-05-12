@@ -22,6 +22,22 @@
 
 - Prestador de Serviço solicita filiação
 
-- Agenciador avalia filiação
+- Prestador informa cpf/cnpj, e-mail e solicita afiliação
 
-- Agenciador aprova filiação
+- Sistema busca cpf e email nos cadastros anteriores
+
+- Sistema exibe um formulário de identificação do Prestador de Serviço
+
+- Prestador de Serviço preenche o formulário
+
+- Sistema valida os dados e armazena-os.
+
+- Sistema exibe um formulário de Serviço
+
+- Formulário de Serviço é preenchido pelo Prestador de Serviço
+
+- Sistemas valida, armazena os dados e exibe um termo de compromisso com a plataforma da Rede
+
+- Prestador aceita os termos estabelecidos
+
+- Sistema adere o Prestador na rede
