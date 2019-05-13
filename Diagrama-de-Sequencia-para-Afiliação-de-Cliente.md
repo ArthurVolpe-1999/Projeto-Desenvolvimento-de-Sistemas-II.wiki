@@ -1,4 +1,3 @@
 ## Diagrama de Sequencia para Afiliação de Cliente
-
+<img src="images/afiliacao_de_cliente.jpeg">
 ***
-![](file:///C:/Users/guilh/Desktop/guizao/Faculdade/3ºSEMESTRE/afiliacao_de_cliente.jpg)
